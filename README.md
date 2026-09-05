@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090c12,100:00e0ff&height=220&section=header&text=Uday%20Sharma&fontSize=52&fontColor=e8ecf3&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Building%20real%20security%20tooling%2C%20not%20just%20studying%20it&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://github.com/AlainOwO">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Software+Developer+%F0%9F%92%BB;Cybersecurity+Enthusiast+%F0%9F%94%90;Building+CloudShield+%E2%80%94+a+DevSecOps+scanner+%F0%9F%9B%A1%EF%B8%8F;Still+debugging+at+midnight+%F0%9F%8C%99&font=JetBrains+Mono&size=20&pause=1200&color=00E0FF&center=true&width=650&height=45"/>
+  <img src="https://readme-typing-svg.demolab.com/?lines=Software+Developer+%F0%9F%92%BB;Cybersecurity+Enthusiast+%F0%9F%94%90;Still+debugging+at+midnight+%F0%9F%8C%99&font=JetBrains+Mono&size=20&pause=1200&color=00E0FF&center=true&width=650&height=45"/>
 </a>
 
 </div>
@@ -90,18 +90,6 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlainOwO&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E0FF&text_color=c9d1d9" height="165"/>
 
 </div>
-
-<br/>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/AlainOwO/AlainOwO/output/github-contribution-grid-snake.svg" width="100%"/>
-
-</div>
-
-> 💡 The snake above needs a one-time setup: add [Platane/snk](https://github.com/Platane/snk) as a GitHub Action in this profile repo so it generates automatically on your contribution graph. Until then, this line just won't render — everything else on this page works with zero setup.
 
 <br/>
 
