@@ -57,6 +57,10 @@
 
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
+![SIEM](https://img.shields.io/badge/SIEM-FF5470?style=for-the-badge&logoColor=white)
+![EDR](https://img.shields.io/badge/EDR-FFB454?style=for-the-badge&logoColor=black)
+![SOAR](https://img.shields.io/badge/SOAR-4FD1C5?style=for-the-badge&logoColor=black)
 ![gitleaks](https://img.shields.io/badge/gitleaks-FFB454?style=for-the-badge&logoColor=black)
 ![semgrep](https://img.shields.io/badge/semgrep-B18BFF?style=for-the-badge&logoColor=black)
 ![trivy](https://img.shields.io/badge/trivy-00E0FF?style=for-the-badge&logoColor=black)
